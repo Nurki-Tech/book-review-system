@@ -193,6 +193,6 @@ Possible future improvements include:
 
 Computer Science | Software Development  | Network Security
 
-GitHub: [Nurki-barigii](https://github.com/Nurki-Tech)
+GitHub: [Nurki-Tech](https://github.com/Nurki-Tech)
 
 
