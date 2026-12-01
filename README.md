@@ -80,7 +80,7 @@ Download and install XAMPP with:
 ### 2. Clone the repository
 
 ```bash
-git clone https://github.com/Nurki-barigii/book-review-system.git
+git clone https://github.com/Nurki-Tech/book-review-system.git
 ```
 
 Or download the repository as a ZIP file and extract it into:
@@ -191,9 +191,9 @@ Possible future improvements include:
 
 **Noor Ali**
 
-Computer Science | Software Development | AI/ML | Network Security
+Computer Science | Software Development  | Network Security
 
-GitHub: [Nurki-barigii](https://github.com/Nurki-barigii)
+GitHub: [Nurki-barigii](https://github.com/Nurki-Tech)
 
 
 This project is intended for educational and portfolio purposes.
