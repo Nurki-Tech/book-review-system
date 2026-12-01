@@ -196,4 +196,3 @@ Computer Science | Software Development  | Network Security
 GitHub: [Nurki-barigii](https://github.com/Nurki-Tech)
 
 
-This project is intended for educational and portfolio purposes.
